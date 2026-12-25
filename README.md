@@ -1,5 +1,4 @@
 # masscan
-![Just I love it](https://github.com/zan8in/masscan/blob/main/assets/golang.png)
 Masscan is a golang library to run masscan scans, parse scan results. 
 
 # What is masscan
@@ -10,17 +9,15 @@ Its usage (parameters, output) is similar to nmap, the most famous port scanner.
 Internally, it uses asynchronous transmission, similar to port scanners like scanrand, unicornscan, and ZMap. It's more flexible, allowing arbitrary port and address ranges.
 # Installation
 ```
-go get github.com/zan8in/masscan
+go get github.com/open0x01/masscan
 ```
 to install the package
 ```
-import "github.com/zan8in/masscan"
+import "github.com/open0x01/masscan"
 ```
 # Dependencies
 - `go` (> `1.10`)
 - masscan (> `1.3.0`)
-  - [download windows masscan](https://github.com/zan8in/masscan/blob/main/bin/masscan-win/masscan.exe)
-  - [download linux masscan](https://github.com/zan8in/masscan/blob/main/bin/masscan-linux/masscan)
 
 
 # Table of content
@@ -37,7 +34,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/zan8in/masscan"
+	"github.com/open0x01/masscan"
 )
 
 // Example
@@ -92,7 +89,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/zan8in/masscan"
+	"github.com/open0x01/masscan"
 )
 
 func main() {
@@ -169,8 +166,3 @@ masscan result count :  10
 
 Process finished with exit code 0
 ```
-# The development soul comes from
-[Ullaakut](https://github.com/Ullaakut/nmap)
-
-# Special thanks 
-李雪松 XueSong Lee
